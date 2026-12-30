@@ -1,0 +1,27 @@
+# Local data, environments and credentials
+data/
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.mplcache/
+.vscode/
+.idea/
+.DS_Store
+*.zip
+
+# Generated models, arrays and individual inspections
+*.pt
+*.pth
+*.onnx
+*.npy
+*.npz
+results/inspections/
+results/*.png
+!results/comparison.png
+!results/mistakes.png
